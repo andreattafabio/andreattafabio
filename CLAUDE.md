@@ -12,7 +12,7 @@ This repo has only that file. There is no site, no build and no Netlify deploy.
 
 ## How a change goes live
 
-- Work on a branch and open a pull request. Fab merges.
+- Work on a branch and open a pull request. Merge it yourself after an independent review of the exact head.
 - A merge to `main` is visible on the public profile at once. There is no preview.
 
 ## Rules
